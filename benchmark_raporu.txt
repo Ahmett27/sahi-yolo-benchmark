@@ -1,0 +1,8 @@
+SAHI Benchmark Raporu
+============================================================
+
+Görüntü: insanlar.png
+  Standart     | Tespit:   2 | Ort. Güven: 0.427 | ≥0.7:   0
+  SAHI+NMM     | Tespit:  22 | Ort. Güven: 0.741 | ≥0.7:  17
+  SAHI+NMS     | Tespit:  22 | Ort. Güven: 0.741 | ≥0.7:  17
+
