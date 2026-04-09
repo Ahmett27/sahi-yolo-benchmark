@@ -26,7 +26,7 @@ pip install sahi ultralytics opencv-python matplotlib numpy
 1. Place your high-resolution images (`.jpg`, `.jpeg`, `.png`) in the same directory as the script.
 2. Run the benchmark script:
 ```bash
-python benchmark_sahi.py
+python sahi_deneme.py
 ```
 3. Check the automatically generated `ciktilar/` (outputs) directory for visualization dashboards, summary charts, and the `benchmark_raporu.txt` text report.
 
@@ -57,7 +57,7 @@ pip install sahi ultralytics opencv-python matplotlib numpy
 1. Test etmek istediğiniz yüksek çözünürlüklü görüntüleri (`.jpg`, `.jpeg`, `.png`) kodun bulunduğu ana dizine ekleyin.
 2. Benchmark betiğini çalıştırın:
 ```bash
-python benchmark_sahi.py
+python sahi_deneme.py
 ```
 3. Üretilen karşılaştırma grafikleri, histogramlar ve `benchmark_raporu.txt` isimli istatistiksel metin raporu için `ciktilar/` klasörünü kontrol edin.
 ```
