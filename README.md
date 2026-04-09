@@ -1,8 +1,3 @@
-Harika bir fikir! Yazdığımız bu profesyonel kodu GitHub'da sergilemek, portföyün için çok güçlü bir adım olacaktır. 
-
-Aşağıda, depona doğrudan kopyalayıp yapıştırabileceğin, projenin amacını, özelliklerini ve nasıl kullanılacağını profesyonel bir dille anlatan, üstte İngilizce ve altta Türkçe olmak üzere çift dilli (bilingual) bir `README.md` dosyası hazırladım.
-
-Kodu kopyalamak için sağ üstteki kopyala butonunu kullanabilirsin:
 
 ```markdown
 # SAHI vs Standard YOLO Benchmark Tool 🚀
